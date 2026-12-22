@@ -1,1 +1,10 @@
 /.cph
+
+# compiled binaries
+*.exe
+*.bin
+*.out
+a.out
+
+# editor scratch files
+tempCodeRunnerFile.*
